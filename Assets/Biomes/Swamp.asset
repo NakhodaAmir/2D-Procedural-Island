@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b15d746b725f0f343abbdcfbeab161d8, type: 3}
+  m_Name: Swamp
+  m_EditorClassIdentifier: 
+  tile: {fileID: 11400000, guid: fa3dde931e0a62d4087053c872e4b985, type: 2}
+  elevatedTile: {fileID: 11400000, guid: da243dcf2d7af0944b362f09cbc0cca8, type: 2}
+  undesiredTile: {fileID: 11400000, guid: 0d54582ede4c1554b9818859460c0552, type: 2}
+  defaultSprite: {fileID: -1888041000731700291, guid: faa2170cff17c4d4cbfb262a3348fec7, type: 3}
+  minMoisture: 0.65
+  minHeat: 0.35

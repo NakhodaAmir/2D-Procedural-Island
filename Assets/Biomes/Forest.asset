@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b15d746b725f0f343abbdcfbeab161d8, type: 3}
+  m_Name: Forest
+  m_EditorClassIdentifier: 
+  tile: {fileID: 11400000, guid: f51f0671ba953074f8f9cfe2cac92e1e, type: 2}
+  elevatedTile: {fileID: 11400000, guid: 751b6e29f4837814ea55944e2fa48d72, type: 2}
+  undesiredTile: {fileID: 11400000, guid: 0d54582ede4c1554b9818859460c0552, type: 2}
+  defaultSprite: {fileID: -255999646967629099, guid: 338bce2da89c40349ae384b4613b67ec, type: 3}
+  minMoisture: 0.35
+  minHeat: 0.35

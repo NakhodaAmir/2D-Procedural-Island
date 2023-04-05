@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b15d746b725f0f343abbdcfbeab161d8, type: 3}
+  m_Name: Tundra
+  m_EditorClassIdentifier: 
+  tile: {fileID: 11400000, guid: 3c5bf6d48eb7ebe4eb20b763fcbb516e, type: 2}
+  elevatedTile: {fileID: 11400000, guid: 575266ef574ac1d4dae075e108e6f467, type: 2}
+  undesiredTile: {fileID: 11400000, guid: 0d54582ede4c1554b9818859460c0552, type: 2}
+  defaultSprite: {fileID: -765074663020036478, guid: 00fd3a513f17e3d4695524d19f16e5bf, type: 3}
+  minMoisture: 0
+  minHeat: 0
