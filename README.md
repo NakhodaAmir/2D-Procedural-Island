@@ -2,12 +2,9 @@
 
 A 2D procedural island generator and playable action-adventure prototype built in **Unity (C#)**. QuestRunner combines multi-layered fractal noise, climate-driven biome mapping, sibling-aware Rule Tiles, and a Finite State Machine (FSM) player controller into a single playable vertical slice.
 
-<!-- 
-1. The Height, Moisture, and Heat debug maps
-2. The generated 5-biome island with elevated terrain
-3. The player running/attacking across biomes
-![QuestRunner Showcase](docs/showcase.gif)
--->
+https://github.com/user-attachments/assets/1d9a2504-b96c-484d-8c6b-e77a66650e90
+
+https://github.com/user-attachments/assets/b1bd83fd-0fd2-4ed7-95cf-aeeab3182dfe
 
 ---
 
